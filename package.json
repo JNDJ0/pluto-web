@@ -1,0 +1,30 @@
+{
+  "name": "pluto-web",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "metrics": "node scripts/metrics.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "pluggy-connect-sdk": "^2.14.2",
+    "pluggy-sdk": "^0.92.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "typescript": "^5"
+  }
+}
