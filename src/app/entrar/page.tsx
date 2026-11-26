@@ -58,7 +58,7 @@ export default function Entrar() {
   return (
     <div className="auth">
       <header className="auth-top">
-        <Link href="/" className="brand"><Logo size={28} cut="var(--hero)" />Pluto</Link>
+        <Link href="/" className="brand"><Logo size={28} ring="var(--hero-ink)" />pluto</Link>
         <LangToggle className="on-dark" />
       </header>
 

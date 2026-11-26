@@ -48,18 +48,18 @@ function Metas() {
                 ) : (
                   <>
                     <div className="kv">
-                      <div><span>{g.perMonth}</span><b style={{ color: "var(--gold)" }}>{brl(m)}</b></div>
+                      <div><span>{g.perMonth}</span><b style={{ color: "var(--accent)" }}>{brl(m)}</b></div>
                       <div><span>{g.timeLeft}</span><b>{t.common.months(ml)}</b></div>
                     </div>
                     <div className="divrow">
                       <div className="dh"><b>{g.thisMonth}</b><span>{g.ofAmount(brl0(goal.monthSavedCents), brl0(m))}</span></div>
-                      <Bar ratio={m > 0 ? goal.monthSavedCents / m : 1} color="var(--gold)" />
+                      <Bar ratio={m > 0 ? goal.monthSavedCents / m : 1} color="var(--accent)" />
                     </div>
                     <div className="formula">{g.formula(brl0(goal.targetCents), brl0(goal.savedCents), t.common.months(ml), brl(m))}</div>
                   </>
                 )}
                 <div className="row2">
-                  <button className="btn gold sm" onClick={() => setSaving(goal)}>{g.saveMoney}</button>
+                  <button className="btn accent sm" onClick={() => setSaving(goal)}>{g.saveMoney}</button>
                   <button className="btn line sm" onClick={() => setEditing(goal)}>{g.edit}</button>
                 </div>
               </section>

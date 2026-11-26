@@ -122,7 +122,7 @@ function Inicio() {
               <span>
                 <span className="gname">{goal.name}</span><br />
                 <span className="gsub">{h.goalSub(brl0(goal.savedCents), brl0(goal.targetCents), shortMonth(goal.deadline))}</span><br />
-                <span className="gsub">{h.saveMonthly(<b style={{ color: "var(--gold)" }}>{brl(monthlyNeed(goal, s.today))}</b>)}</span>
+                <span className="gsub">{h.saveMonthly(<b style={{ color: "var(--accent)" }}>{brl(monthlyNeed(goal, s.today))}</b>)}</span>
               </span>
             </Link>
           </section>

@@ -25,7 +25,7 @@ function Orcamento() {
   const goals = s.goals.reduce((a, g) => a + monthlyNeed(g, s.today), 0);
   const free = income - planned - goals;
   const segs = s.divisions.map((d, i) => ({ key: `d${d.id}`, name: d.name, v: d.limitCents, c: SEGS[i % SEGS.length] }));
-  if (goals > 0) segs.push({ key: "goals", name: b.goalsSeg, v: goals, c: "var(--gold)" });
+  if (goals > 0) segs.push({ key: "goals", name: b.goalsSeg, v: goals, c: "var(--accent)" });
   const base = Math.max(income, planned + goals) || 1;
   const unassigned = EXP_CATS.filter((c) => !s.divisions.some((d) => d.cats.includes(c)));
   const unassignedSpent = s.transactions.filter((x) => unassigned.includes(x.category) && x.amountCents < 0)

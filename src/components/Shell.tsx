@@ -62,7 +62,7 @@ export function Shell({ children }: { children: ReactNode }) {
     <div className="shell">
       <aside className="side">
         <div className="side-top">
-          <Link href="/" className="brand"><Logo size={30} cut="var(--surface)" />Pluto</Link>
+          <Link href="/" className="brand"><Logo size={30} />pluto</Link>
           <LangToggle />
         </div>
         <nav className="sidenav" aria-label={t.nav.main}>
@@ -79,7 +79,7 @@ export function Shell({ children }: { children: ReactNode }) {
       </aside>
 
       <header className="mtop">
-        <Link href="/" className="brand"><Logo size={26} />Pluto</Link>
+        <Link href="/" className="brand"><Logo size={26} />pluto</Link>
         <div className="mtop-right">
           <MonthSwitch />
           <LangToggle />

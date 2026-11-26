@@ -439,7 +439,7 @@ export function SaveSheet({ goal, onClose }: { goal: Goal; onClose: () => void }
           <input id="sv-amt" inputMode="decimal" value={amount} onChange={(e) => setAmount(e.target.value)} /></div>
         <p className="muted">{f.note}</p>
         {act.error && <p className="err">{act.error}</p>}
-        <button className="btn gold" disabled={act.busy}>{f.submit}</button>
+        <button className="btn accent" disabled={act.busy}>{f.submit}</button>
       </form>
     </Sheet>
   );

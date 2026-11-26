@@ -17,7 +17,7 @@ export default function Home() {
   return (
     <div className="site">
       <header className="site-nav">
-        <Link href="/" className="brand"><Logo size={30} cut="var(--hero)" />Pluto</Link>
+        <Link href="/" className="brand"><Logo size={30} ring="var(--hero-ink)" />pluto</Link>
         <div className="site-nav-right">
           <LangToggle className="on-dark" />
           <Link href="/entrar" className="site-signin">{l.signIn}</Link>
@@ -27,7 +27,7 @@ export default function Home() {
 
       <section className="site-hero">
         <div className="site-hero-in">
-          <p className="eyebrow gold">{l.eyebrow}</p>
+          <p className="eyebrow accent">{l.eyebrow}</p>
           <h1>{l.h1}</h1>
           <p className="site-lede">{l.lede}</p>
           <div className="site-cta">
@@ -35,7 +35,7 @@ export default function Home() {
             <a href="#como-funciona" className="btn line">{l.how}</a>
           </div>
         </div>
-        <div className="site-orbit" aria-hidden="true"><Logo size={220} cut="var(--hero)" /></div>
+        <div className="site-orbit" aria-hidden="true"><Logo size={200} ring="var(--hero-ink)" /></div>
       </section>
 
       <section className="site-sec">
@@ -72,7 +72,8 @@ export default function Home() {
 
       <footer className="site-foot">
         <div>
-          <div className="brand"><Logo size={24} cut="var(--ground)" />Pluto - leve seu dinheiro mais longe</div>
+          <div className="brand"><Logo size={24} />pluto</div>
+          <p className="site-tagline">{l.h1}</p>
           <p className="muted">{l.footer}</p>
         </div>
         <ul>

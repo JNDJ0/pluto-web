@@ -105,7 +105,7 @@ export function Ring({ p, size = 76 }: { p: number; size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 76 76" aria-hidden="true" style={{ flex: "none" }}>
       <circle cx="38" cy="38" r={r} fill="none" stroke="var(--line)" strokeWidth="8" />
-      <circle cx="38" cy="38" r={r} fill="none" stroke="var(--gold)" strokeWidth="8" strokeLinecap="round"
+      <circle cx="38" cy="38" r={r} fill="none" stroke="var(--accent)" strokeWidth="8" strokeLinecap="round"
         strokeDasharray={`${(c * pp).toFixed(1)} ${c.toFixed(1)}`} transform="rotate(-90 38 38)" />
       <text x="38" y="43" textAnchor="middle" fill="var(--ink)" fontFamily="var(--body)" fontSize="15" fontWeight="700">
         {Math.round(pp * 100)}%

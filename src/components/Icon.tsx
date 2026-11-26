@@ -45,11 +45,30 @@ export function Icon({ name, size = 20 }: { name: string; size?: number }) {
   );
 }
 
-export function Logo({ size = 30, cut = "var(--ground)" }: { size?: number; cut?: string }) {
+/**
+ * The "Órbita" mark: an aqua planet, a ring that passes behind it at the top and in front at the
+ * bottom, and a coral coin riding the ring. `size` is the height; `ring` should contrast with the
+ * background (dark on light surfaces, light on dark ones). The "$" only shows where it's legible.
+ */
+export function Logo({ size = 30, ring = "var(--ink)" }: { size?: number; ring?: string }) {
+  const cx = 22.8, cy = 16.7, rx = 21.7, ry = 5.6;
+  const orbit = { fill: "none", stroke: ring, strokeWidth: 2.4, strokeLinecap: "round" as const };
   return (
-    <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-      <circle cx="16" cy="16" r="14" fill="var(--hero-gold)" />
-      <circle cx="22" cy="11" r="10" fill={cut} />
+    <svg width={(size * 47) / 32} height={size} viewBox="0 0 47 32" aria-hidden="true">
+      <g transform={`rotate(-20 ${cx} ${cy})`}>
+        <ellipse cx={cx} cy={cy} rx={rx} ry={ry} {...orbit} />
+      </g>
+      <circle cx="23.1" cy="16.3" r="13.1" fill="#6fe3ec" />
+      <g transform={`rotate(-20 ${cx} ${cy})`}>
+        <path d={`M${cx - rx} ${cy} A${rx} ${ry} 0 0 0 ${cx + rx} ${cy}`} {...orbit} />
+      </g>
+      <circle cx="41.1" cy="7.6" r="4.8" fill="#ff8a5b" />
+      {size >= 40 && (
+        <>
+          <circle cx="41.1" cy="7.6" r="3.7" fill="none" stroke="#e0693c" strokeWidth=".6" />
+          <text x="41.1" y="9.5" textAnchor="middle" fontSize="5.4" fontWeight="800" fill="#0b1426" fontFamily="var(--display)">$</text>
+        </>
+      )}
     </svg>
   );
 }
